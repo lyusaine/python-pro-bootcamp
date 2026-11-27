@@ -1,0 +1,9 @@
+# Keys, Authentication & Environment Variables: Send SMS
+## Concepts
+- Understanding API Authentication.
+- Using API Keys to authenticate and get the weather from OpenWeatherMap.
+- Sending alerts via WhatsApp.
+- Using PythonAnywhere to automate the Python script.
+- Understanding Environment variables and hiding API Keys.
+## Rain Alert App
+![Day 35](../../assets/day-035.gif)
