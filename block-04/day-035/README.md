@@ -6,4 +6,4 @@
 - Using PythonAnywhere to automate the Python script.
 - Understanding Environment variables and hiding API Keys.
 ## Rain Alert App
-![Day 35](../../assets/day-035.jpg)
+<img src="../../assets/day-035.jpg" style="width: 35%;" />
