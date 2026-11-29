@@ -77,3 +77,4 @@ The course is taught by **Dr. Angela Yu**, Developer and Lead Instructor at the 
 - [Day 33:](./block-04/day-033/README.md) API Endpoints & API Parameters - ISS Overhead Notifier.
 - [Day 34:](./block-04/day-034/README.md) API Practice - Creating a GUI Quiz App.
 - [Day 35:](./block-04/day-035/README.md) Keys, Authentication & Environment Variables: Send SMS.
+- [Day 36:](./block-04/day-036/README.md) Stock Trading News Alert Project.
