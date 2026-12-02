@@ -5,4 +5,4 @@
 - Autofilling dates using strftime.
 - Using HTTP Put and Delete requests.
 ## Habit Tracking
-![Day 37](../../assets/day-037.gif)
+<img src="../../assets/day-037.png" />
