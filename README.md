@@ -79,3 +79,4 @@ The course is taught by **Dr. Angela Yu**, Developer and Lead Instructor at the 
 - [Day 35:](./block-04/day-035/README.md) Keys, Authentication & Environment Variables: Send SMS.
 - [Day 36:](./block-04/day-036/README.md) Stock Trading News Alert Project.
 - [Day 37:](./block-04/day-037/README.md) Habit Tracking Project: API Post Requests & Headers.
+- [Day 38:](./block-04/day-038/README.md) Workout Tracking Using Google Sheets.
