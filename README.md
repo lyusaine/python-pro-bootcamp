@@ -80,3 +80,4 @@ The course is taught by **Dr. Angela Yu**, Developer and Lead Instructor at the 
 - [Day 36:](./block-04/day-036/README.md) Stock Trading News Alert Project.
 - [Day 37:](./block-04/day-037/README.md) Habit Tracking Project: API Post Requests & Headers.
 - [Day 38:](./block-04/day-038/README.md) Workout Tracking Using Google Sheets.
+- [Day 39:](./block-04/day-039/README.md) Capstone Part 1: Flight Deal Finder.
