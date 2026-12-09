@@ -84,4 +84,5 @@ The course is taught by **Dr. Angela Yu**, Developer and Lead Instructor at the 
 - [Day 40:](./block-04/day-040/README.md) Capstone Part 2: Flight Club.
 
 **Block 5:**
-- [Day 41:](./block-05/day-041/README.md) 
+- [Day 41:](./block-05/day-041/README.md) Web Foundation - Introduction to HTML.
+- [Day 42:](./block-05/day-042/README.md) Web Foundation - Intermediate HTML.
