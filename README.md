@@ -88,3 +88,4 @@ The course is taught by **Dr. Angela Yu**, Developer and Lead Instructor at the 
 - [Day 42:](./block-05/day-042/README.md) Web Foundation - Intermediate HTML.
 - [Day 43:](./block-05/day-043/README.md) Web Foundation - Introduction to CSS.
 - [Day 44:](./block-05/day-044/README.md) Web Foundation - Intermediate CSS.
+- [Day 45:](./block-05/day-045/README.md) Web Scraping with Beautiful Soup.
