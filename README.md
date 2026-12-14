@@ -89,3 +89,4 @@ The course is taught by **Dr. Angela Yu**, Developer and Lead Instructor at the 
 - [Day 43:](./block-05/day-043/README.md) Web Foundation - Introduction to CSS.
 - [Day 44:](./block-05/day-044/README.md) Web Foundation - Intermediate CSS.
 - [Day 45:](./block-05/day-045/README.md) Web Scraping with Beautiful Soup.
+- [Day 46:](./block-05/day-046/README.md) Youtube Music Playlist using the Musical Time Machine.
