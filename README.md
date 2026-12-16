@@ -91,3 +91,4 @@ The course is taught by **Dr. Angela Yu**, Developer and Lead Instructor at the 
 - [Day 45:](./block-05/day-045/README.md) Web Scraping with Beautiful Soup.
 - [Day 46:](./block-05/day-046/README.md) Youtube Music Playlist using the Musical Time Machine.
 - [Day 47:](./block-05/day-047/README.md) Automated Amazon Price Tracker.
+- [Day 48:](./block-05/day-048/README.md) Selenium Webdriver Browser and Game Playing Bot.
