@@ -93,3 +93,4 @@ The course is taught by **Dr. Angela Yu**, Developer and Lead Instructor at the 
 - [Day 47:](./block-05/day-047/README.md) Automated Amazon Price Tracker.
 - [Day 48:](./block-05/day-048/README.md) Selenium Webdriver Browser and Game Playing Bot.
 - [Day 49:](./block-05/day-049/README.md) Automating your Exercise Routine at the Gym.
+- [Day 50:](./block-05/day-050/README.md) Auto Tindog Swiping Bot.
