@@ -94,3 +94,6 @@ The course is taught by **Dr. Angela Yu**, Developer and Lead Instructor at the 
 - [Day 48:](./block-05/day-048/README.md) Selenium Webdriver Browser and Game Playing Bot.
 - [Day 49:](./block-05/day-049/README.md) Automating your Exercise Routine at the Gym.
 - [Day 50:](./block-05/day-050/README.md) Auto Tindog Swiping Bot.
+
+**Block 6:**
+- [Day 51:](./block-06/day-051/README.md) Internet Speed X Complaint Bot.
