@@ -97,3 +97,4 @@ The course is taught by **Dr. Angela Yu**, Developer and Lead Instructor at the 
 
 **Block 6:**
 - [Day 51:](./block-06/day-051/README.md) Internet Speed X Complaint Bot.
+- [Day 52:](./block-06/day-052/README.md) Instagram Follower Bot.
