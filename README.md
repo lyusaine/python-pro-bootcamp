@@ -99,3 +99,4 @@ The course is taught by **Dr. Angela Yu**, Developer and Lead Instructor at the 
 - [Day 51:](./block-06/day-051/README.md) Internet Speed X Complaint Bot.
 - [Day 52:](./block-06/day-052/README.md) Instagram Follower Bot.
 - [Day 53:](./block-06/day-053/README.md) Web Scraping Capstone - Data Entry Job Automation.
+- [Day 54:](./block-06/day-054/README.md) Introduction to Web Development with Flask.
