@@ -100,3 +100,4 @@ The course is taught by **Dr. Angela Yu**, Developer and Lead Instructor at the 
 - [Day 52:](./block-06/day-052/README.md) Instagram Follower Bot.
 - [Day 53:](./block-06/day-053/README.md) Web Scraping Capstone - Data Entry Job Automation.
 - [Day 54:](./block-06/day-054/README.md) Introduction to Web Development with Flask.
+- [Day 55:](./block-06/day-055/README.md) HTML & URL Parsing in Flask and the Higher Lower Game.
